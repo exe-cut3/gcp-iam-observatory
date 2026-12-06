@@ -140,3 +140,7 @@
 {"date":"2026-12-05","from":"unlisted","service":"containersecurity","to":"restricted","type":"status_change","version":null}
 {"count":6,"date":"2026-12-05","methods":["dataplex.projects.locations.entryGroups.entryLinks.list","dataplex.projects.locations.entryLinkTypes.create","dataplex.projects.locations.entryLinkTypes.delete","dataplex.projects.locations.entryLinkTypes.get","dataplex.projects.locations.entryLinkTypes.list","dataplex.projects.locations.entryLinkTypes.patch"],"service":"dataplex","type":"new_methods"}
 {"count":1,"date":"2026-12-05","methods":["notebooks.projects.locations.instances.reportTelemetry"],"service":"notebooks","type":"new_methods"}
+{"count":4,"date":"2026-12-06","methods":["aiplatform.projects.locations.voices.create","aiplatform.projects.locations.voices.delete","aiplatform.projects.locations.voices.get","aiplatform.projects.locations.voices.list"],"service":"aiplatform","type":"new_methods"}
+{"count":3,"date":"2026-12-06","methods":["chat.spaces.threads.get","chat.spaces.threads.list","chat.spaces.threads.patch"],"service":"chat","type":"new_methods"}
+{"date":"2026-12-06","from":"restricted","methodCount":2,"service":"containersecurity","to":"unlisted","type":"status_change","version":"v1"}
+{"count":1,"date":"2026-12-06","methods":["notebooks.projects.locations.instances.reportTelemetry"],"service":"notebooks","type":"removed_methods"}
