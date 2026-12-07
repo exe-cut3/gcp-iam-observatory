@@ -144,3 +144,6 @@
 {"count":3,"date":"2026-12-06","methods":["chat.spaces.threads.get","chat.spaces.threads.list","chat.spaces.threads.patch"],"service":"chat","type":"new_methods"}
 {"date":"2026-12-06","from":"restricted","methodCount":2,"service":"containersecurity","to":"unlisted","type":"status_change","version":"v1"}
 {"count":1,"date":"2026-12-06","methods":["notebooks.projects.locations.instances.reportTelemetry"],"service":"notebooks","type":"removed_methods"}
+{"date":"2026-12-07","from":"unlisted","service":"containersecurity","to":"restricted","type":"status_change","version":null}
+{"count":5,"date":"2026-12-07","methods":["networkservices.projects.locations.cdnEdgeExtensions.create","networkservices.projects.locations.cdnEdgeExtensions.delete","networkservices.projects.locations.cdnEdgeExtensions.get","networkservices.projects.locations.cdnEdgeExtensions.list","networkservices.projects.locations.cdnEdgeExtensions.patch"],"service":"networkservices","type":"new_methods"}
+{"count":1,"date":"2026-12-07","methods":["notebooks.projects.locations.instances.reportTelemetry"],"service":"notebooks","type":"new_methods"}
