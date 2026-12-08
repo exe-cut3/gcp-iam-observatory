@@ -511,8 +511,8 @@
  },
  "containersecurity": {
   "api": "containersecurity",
-  "status": "restricted",
-  "version": null
+  "status": "unlisted",
+  "version": "v1"
  },
  "contentwarehouse": {
   "api": "contentwarehouse",
@@ -991,6 +991,11 @@
  },
  "issuerswitch": {
   "api": "issuerswitch",
+  "status": "not_found",
+  "version": null
+ },
+ "kokoro": {
+  "api": "kokoro",
   "status": "not_found",
   "version": null
  },
@@ -1491,6 +1496,11 @@
  },
  "telemetry": {
   "api": "telemetry",
+  "status": "restricted",
+  "version": null
+ },
+ "telemetrymanagement": {
+  "api": "telemetrymanagement",
   "status": "restricted",
   "version": null
  },
