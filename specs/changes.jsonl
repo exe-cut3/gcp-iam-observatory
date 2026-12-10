@@ -151,3 +151,4 @@
 {"date":"2026-12-08","methodCount":0,"service":"kokoro","status":"not_found","type":"new_api","version":null}
 {"count":9,"date":"2026-12-08","methods":["secretmanager.projects.locations.backups.create","secretmanager.projects.locations.backups.delete","secretmanager.projects.locations.backups.get","secretmanager.projects.locations.backups.list","secretmanager.projects.locations.backups.patch","secretmanager.projects.locations.backups.restore","secretmanager.projects.locations.operations.cancel","secretmanager.projects.locations.operations.get","secretmanager.projects.locations.operations.list"],"service":"secretmanager","type":"new_methods"}
 {"date":"2026-12-08","methodCount":0,"service":"telemetrymanagement","status":"restricted","type":"new_api","version":null}
+{"count":1,"date":"2026-12-10","methods":["firebasetelemetryadmin.projects.locations.mappingFiles.generateUploadUri"],"service":"firebasetelemetryadmin","type":"new_methods"}
