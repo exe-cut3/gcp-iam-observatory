@@ -168,3 +168,5 @@
 {"count":6,"date":"2026-12-17","methods":["apigee.projects.locations.authProviders.compute","apigee.projects.locations.authProviders.create","apigee.projects.locations.authProviders.delete","apigee.projects.locations.authProviders.get","apigee.projects.locations.authProviders.list","apigee.projects.locations.authProviders.patch"],"service":"apigee","type":"new_methods"}
 {"date":"2026-12-17","from":"unlisted","service":"containersecurity","to":"restricted","type":"status_change","version":null}
 {"count":2,"date":"2026-12-17","methods":["dataplex.projects.locations.entryGroups.changeEvents.get","dataplex.projects.locations.entryGroups.changeEvents.list"],"service":"dataplex","type":"new_methods"}
+{"date":"2026-12-18","from":"restricted","methodCount":2,"service":"containersecurity","to":"unlisted","type":"status_change","version":"v1"}
+{"count":5,"date":"2026-12-18","methods":["datacatalog.catalog.search","datacatalog.projects.locations.operations.cancel","datacatalog.projects.locations.operations.delete","datacatalog.projects.locations.operations.get","datacatalog.projects.locations.operations.list"],"service":"datacatalog","type":"removed_methods"}
