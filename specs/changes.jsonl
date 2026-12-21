@@ -173,3 +173,4 @@
 {"count":2,"date":"2026-12-19","methods":["aiplatform.projects.locations.decisions.create","aiplatform.projects.locations.publishers.v1.decisions"],"service":"aiplatform","type":"new_methods"}
 {"date":"2026-12-19","from":"unlisted","service":"containersecurity","to":"restricted","type":"status_change","version":null}
 {"date":"2026-12-20","from":"restricted","methodCount":2,"service":"containersecurity","to":"unlisted","type":"status_change","version":"v1"}
+{"date":"2026-12-21","from":"listed","methodCount":11,"service":"blockchainnodeengine","to":"unlisted","type":"status_change","version":"v1"}
