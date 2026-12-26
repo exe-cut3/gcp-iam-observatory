@@ -201,7 +201,7 @@
  },
  "blockchainnodeengine": {
   "api": "blockchainnodeengine",
-  "status": "listed",
+  "status": "unlisted",
   "version": "v1"
  },
  "blockchainvalidatormanager": {
@@ -511,8 +511,8 @@
  },
  "containersecurity": {
   "api": "containersecurity",
-  "status": "unlisted",
-  "version": "v1"
+  "status": "restricted",
+  "version": null
  },
  "contentwarehouse": {
   "api": "contentwarehouse",
