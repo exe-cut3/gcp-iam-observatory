@@ -201,7 +201,7 @@
  },
  "blockchainnodeengine": {
   "api": "blockchainnodeengine",
-  "status": "unlisted",
+  "status": "listed",
   "version": "v1"
  },
  "blockchainvalidatormanager": {
