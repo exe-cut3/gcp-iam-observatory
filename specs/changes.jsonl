@@ -183,3 +183,4 @@
 {"date":"2026-12-29","from":"listed","methodCount":11,"service":"blockchainnodeengine","to":"unlisted","type":"status_change","version":"v1"}
 {"date":"2026-12-29","from":"restricted","methodCount":2,"service":"containersecurity","to":"unlisted","type":"status_change","version":"v1"}
 {"date":"2027-01-01","from":"unlisted","service":"containersecurity","to":"restricted","type":"status_change","version":null}
+{"date":"2027-01-02","from":"restricted","methodCount":2,"service":"containersecurity","to":"unlisted","type":"status_change","version":"v1"}
